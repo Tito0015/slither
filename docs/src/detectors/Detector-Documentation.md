@@ -1014,8 +1014,6 @@ Attackers can trigger unexpected behaviour by calling `bug(1)`.
 
 Use a recent compiler version. If `solc` <`0.4.5` is required, check the `enum` conversion range.
 
-
-
 ## ERC-7562 banned opcodes
 
 ### Configuration
@@ -1053,8 +1051,6 @@ Bundlers reject the operation although on-chain tests may pass.
 Remove banned opcodes from every path reachable from validation. Use `validationData`
 for time bounds and `msg.sender` instead of `tx.origin`. Stake the entity if validation
 must read a balance.
-
-
 
 ## ERC-7562 unverified delegatecall
 
